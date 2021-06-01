@@ -49,7 +49,7 @@ At this point, you can start jupyter-lab in __any directory of your choice__, cr
 2. Launch jupyter typing `jupyter-lab`
 3. A web browser should open showing something like
 ![A screenshot of jupyter](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyterlab.png)
-4. Click on the Python logo with name env_intro2python2021 (or on the one named Python 3)
+4. Click on the Python logo with name env_iproml_2021 (or on the one named Python 3)
 5. Next to '[ ]:' type `print('Hello, world!')`
 ![Hello, world!](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/HelloWorldBefore.png)
 6. Click on the Run icon (the gray triangle above the editor). You should get:
