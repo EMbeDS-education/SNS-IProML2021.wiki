@@ -5,18 +5,17 @@ To download a jupyter notebook, right-click on the link, and select 'Save link a
 ### Class 1: 
 * [Slides](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/slides/01introduction.pdf)
 * Jupyter notebooks: 
-    * [Console I/O and Variables](
-https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb) [[rendered](https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)] 
+    * [Console I/O and Variables](https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/01ConsoleIOandVariables.ipynb)
     * Created or modified in class
         * [Hello, World!](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/HelloWorld.ipynb)
         * [Console I/O and Variables](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_01ConsoleIOandVariables.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class0.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class00.xlsx)
 
 
 ### Class 2:
 * Jupyter notebooks: 
-    * [Data types and operations](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb) [[rendered]](
+    * [Data types and operations](
 https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/02DataTypesAndOperations.ipynb)
     * Created or modified in class
@@ -26,39 +25,39 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
 
 ### Class 3:
 * Jupyter notebooks: 
-    * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/03Collections.ipynb) [[rendered]](
+    * [Collections and first taste of plots](
 https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/03Collections.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/03Collections.ipynb)
     * Created or modified in class
         * [Collections and first taste of plots](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
-* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/IPDP20202021_Class02.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class02.xlsx)
 
 ### Class 4:
 * Jupyter notebooks: 
-    * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[rendered]](
+    * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](
 https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
-* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/IPDP20202021_Class03.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class03.xlsx)
 
 ### Class 5:
 * Jupyter notebooks: 
-    * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/05Functions.ipynb) [[rendered]](
+    * [Functions and applications to analysis of SIR models](
 https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05Functions.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05Functions.ipynb)
         * ERODE files of the SIR model [CRN](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/erodeModels/SIR_RN.ode), [ODE](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/erodeModels/SIR_ODE.ode)
-    * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[rendered]](
+    * [Creation of word clouds for COVID-related online news](
 https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
     * Created or modified in class
         * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
         * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) 
-* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/IPDP20202021_Class04.xlsx)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class04.xlsx)
 
 ### Class 6:
 * Jupyter notebooks: 
-    * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[rendered]](
+    * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](
 https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
        * Files imported by the main jupyter notebook to be put in the same folder of the main file.
