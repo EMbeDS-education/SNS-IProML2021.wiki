@@ -5,7 +5,7 @@ This page explains how to install Python and the Jupyter editor on your machine.
 
 ## Install Python
 1. Visit the [download page of Python](https://www.python.org/downloads/release/python-3810/)
-2. Download the version 3.8.X of Python for your machine
+2. Download the version 3.8.10 of Python for your machine
 3. Install the downloaded package
     1. If requested, select 'Add Python to PATH'
     2. If requested, disable path length limit
