@@ -22,3 +22,50 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
     * Created or modified in class
         * [Data types and operations](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_02DataTypesAndOperations.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class01.xlsx)
+
+
+### Class 3:
+* Jupyter notebooks: 
+    * [Collections and first taste of plots](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/03Collections.ipynb) [[rendered]](
+https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/03Collections.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/03Collections.ipynb)
+    * Created or modified in class
+        * [Collections and first taste of plots](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_03Collections.ipynb)
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/IPDP20202021_Class02.xlsx)
+
+### Class 4:
+* Jupyter notebooks: 
+    * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb) [[rendered]](
+https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
+    * Created or modified in class
+        * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/IPDP20202021_Class03.xlsx)
+
+### Class 5:
+* Jupyter notebooks: 
+    * [Functions and applications to analysis of SIR models](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/05Functions.ipynb) [[rendered]](
+https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05Functions.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05Functions.ipynb)
+        * ERODE files of the SIR model [CRN](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/erodeModels/SIR_RN.ode), [ODE](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/erodeModels/SIR_ODE.ode)
+    * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb) [[rendered]](
+https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/05WordCloudCovid.ipynb)
+    * Created or modified in class
+        * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
+        * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) 
+* [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/IPDP20202021_Class04.xlsx)
+
+### Class 6:
+* Jupyter notebooks: 
+    * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb) [[rendered]](
+https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/06ModulesExceptionsAndOOP.ipynb)
+       * Files imported by the main jupyter notebook to be put in the same folder of the main file.
+         * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/test_import_py.py)
+         * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/test_import_nb.ipynb)
+       * Files imported by the main jupyter notebook to be put in a folder named _otherpath_ placed in the same folder of the main file.
+           * [Imported Python file](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/otherpath/test_import_py_Copy1.py)
+           * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/otherpath/test_import_nb_Copy1.ipynb)
+    * Created or modified in class
+        * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_06ModulesExceptionsAndOOP.ipynb)
