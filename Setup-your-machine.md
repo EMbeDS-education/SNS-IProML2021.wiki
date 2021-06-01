@@ -35,11 +35,11 @@ This page explains how to install Python and the Jupyter editor on your machine.
 
 4. [Optional] Install additional useful jupyter-lab extension
    1. Install a spell-checker for Markdown cells
-      - python3 -m pip install jupyter_contrib_nbextensions
-      - jupyter contrib nbextension install --user
-      - jupyter nbextension enable spellchecker/main
+      - `python3 -m pip install jupyter_contrib_nbextensions`
+      - `jupyter contrib nbextension install --user`
+      - `jupyter nbextension enable spellchecker/main`
    2. Install a debugger (only for jupyter-lab 3 or superior)
-      - python3 -m pip install xeus-python notebook
+      - `python3 -m pip install xeus-python notebook`
   
 
 At this point, you can start jupyter-lab in __any directory of your choice__, create a new notebook and select the kernel
