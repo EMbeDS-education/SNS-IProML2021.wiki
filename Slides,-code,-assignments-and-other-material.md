@@ -46,6 +46,8 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/04ControlAndRepetitionStatements.ipynb)
     * Created or modified in class
         * [Control and repetition statements (if, loops), and CSV manipulation/visualization applied on COVID-19 data](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/in_class_04ControlAndRepetitionStatements.ipynb) 
+   * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/04ControlAndRepetitionStatements_Assignments.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/04ControlAndRepetitionStatements_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class03.xlsx)
 
 ### Class 5:
@@ -60,6 +62,8 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
     * Created or modified in class
         * [Functions and applications to analysis of SIR models](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_05Functions.ipynb) 
         * [Creation of word clouds for COVID-related online news](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/in_class_05WordCloudCovid.ipynb) 
+    * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class04.xlsx)
 
 ### Class 6:
@@ -75,3 +79,5 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
            * [Imported Jupyter notebook](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/otherpath/test_import_nb_Copy1.ipynb)
     * Created or modified in class
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_06ModulesExceptionsAndOOP.ipynb)
+    * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb)
