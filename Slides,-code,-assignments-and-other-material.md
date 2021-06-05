@@ -49,6 +49,10 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
    * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/04ControlAndRepetitionStatements_Assignments.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/04ControlAndRepetitionStatements_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class03.xlsx)
+* CSV files with COVID'19 data:
+  * [Friday the 8th of May 2020](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/covid19/dpc-covid19-ita-andamento-nazionale.csv). 
+  * [Friday the 26th of February 2021](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/
+covid19/dpc-covid19-ita-andamento-nazionale_26_02_2021.csv).
 
 ### Class 5:
 * Jupyter notebooks: 
