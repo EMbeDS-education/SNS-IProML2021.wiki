@@ -49,4 +49,5 @@ We will use **Pyhton** as the programming language and statistical software of c
 ### Evaluation
 Students can attend single modules. These are ‘attività trasversali’, hence there will not be an exam, but an attendance certificate (attestazione di presenza) with mandatory attendance of at least 80%. 
 
-**Attendance**: Due to restriction imposed by the COVID-19 epidemics, the course will likely be conducted remotely.
+### Attendance
+Due to restriction imposed by the COVID-19 epidemics, the course will likely be conducted remotely.
