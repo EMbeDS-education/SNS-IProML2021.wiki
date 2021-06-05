@@ -51,8 +51,7 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class03.xlsx)
 * CSV files with COVID'19 data:
   * [Friday the 8th of May 2020](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/covid19/dpc-covid19-ita-andamento-nazionale.csv). 
-  * [Friday the 26th of February 2021](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/
-covid19/dpc-covid19-ita-andamento-nazionale_26_02_2021.csv).
+  * [Friday the 26th of February 2021](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/covid19/dpc-covid19-ita-andamento-nazionale_26_02_2021.csv).
 
 ### Class 5:
 * Jupyter notebooks: 
