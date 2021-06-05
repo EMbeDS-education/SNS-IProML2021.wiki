@@ -68,6 +68,11 @@ https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNote
     * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/05Functions_Assignments.ipynb)
 * [Results of the Kahoot](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/kahoot/Class04.xlsx)
+* CSV files with SIR model data:
+  * [CSV for the case R_0 = 0.25](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_0.25.cdat) 
+  * [CSV for the case R_0 = 0.50](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_0.50.cdat)
+  * [CSV for the case R_0 = 1.00](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_1.00.cdat)
+  * [CSV for the case R_0 = 2.00](https://raw.githubusercontent.com/EMbeDS-education/SNS-IProML2021/main/jupyter/jupyterNotebooks/csv/SIR_ERODE/sirR0_2.00.cdat)
 
 ### Class 6:
 * Jupyter notebooks: 
