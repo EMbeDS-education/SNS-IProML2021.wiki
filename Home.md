@@ -1,6 +1,9 @@
-This website collects material for the PhD courses **Introduction to Programming and Machine Learning in Python** Module **1** and Module **2** held
+This website collects material for the PhD courses **IProML: Introduction to Programming and Machine Learning in Python** 
+- **Module 1** and **Module 2** 
+
+The courses are held
 - in June-July 2021 at Scuola Normale Superiore, Pisa
-- by Andrea Vandin and Daniele Licari
+- by [Andrea Vandin](https://www.santannapisa.it/en/andrea-vandin) and [Daniele Licari](https://www.linkedin.com/in/daniele-licari/)
 
 The right-sidebar can be used to navigate pages related to the course, e.g., to retrieve slides, code and assignments for our Lectures. 
 
@@ -9,14 +12,14 @@ The right-sidebar can be used to navigate pages related to the course, e.g., to 
 # SYLLABUS INFORMATION
 
 **Course responsibles**: 
-- Andrea Vandin (andrea.vandin@santannapisa.it)
-- Daniele Licari (daniele.licari@santannapisa.it)
+- [Andrea Vandin](https://www.santannapisa.it/en/andrea-vandin) (andrea.vandin@santannapisa.it)
+- [Daniele Licari](https://www.linkedin.com/in/daniele-licari/) (daniele.licari@santannapisa.it)
  
 **Language**: English
 
 **Duration**: 
-- Module 1 16h, From 18/06/2021 to 02/07/2021 
-- Module 2 14h, From 05/07/2021 to 19/07/2021
+- Module 1: 16h, From 18/06/2021 to 02/07/2021 
+- Module 2: 14h, From 05/07/2021 to 19/07/2021
 
 
 ### Description 
@@ -47,7 +50,9 @@ We will use **Pyhton** as the programming language and statistical software of c
 
 
 ### Evaluation
-Students can attend single modules. These are ‘attività trasversali’, hence there will not be an exam, but an attendance certificate (attestazione di presenza) with mandatory attendance of at least 80%. 
+Students can attend single modules. These are ‘attività trasversali’, hence there will not be an exam, but an attendance certificate (attestazione di presenza) with mandatory attendance of at least 80%.
+
+Regular coding assignments will be provided to increase the learning outcome and to self-evaluate students' learning process.
 
 ### Attendance
 Due to restriction imposed by the COVID-19 epidemics, the course will likely be conducted remotely.
