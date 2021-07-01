@@ -93,19 +93,13 @@ https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNoteb
 ---
 
 # Module 2
-### Class 1: 
+### Classes 1 & 2: 
 * Jupyter notebooks: 
     * [Course and project description](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
 
     * [Advanced Libraries for data manipulation/visualization and applications to ](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
     * Created or modified in class
       - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_in_class_01NumPy_Pandas.ipynb)
-
-
-### Class 2: 
-* Jupyter notebooks: 
-    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)
 
 
 ### Class 3: 
