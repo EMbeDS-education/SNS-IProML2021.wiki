@@ -89,3 +89,43 @@ https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNoteb
         * [Modules, Exceptions, and Object-oriented Programming and applications to betting markets](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/in_class_06ModulesExceptionsAndOOP.ipynb)
     * [Assignments](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb) 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/assignments/06ModulesExceptionsAndOOP_Assignments.ipynb)
+
+---
+
+# Module 2
+### Class 1: 
+* Jupyter notebooks: 
+    * [Course and project description](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
+
+    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
+    * Created or modified in class
+      - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_in_class_01NumPy_Pandas.ipynb)
+
+
+### Class 2: 
+* Jupyter notebooks: 
+    * [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb)
+
+
+### Class 3: 
+- Jupyter notebooks: 
+  - [BreastCancer 1: Preprocessing and Unsupervised ML](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_02BreastCancer_Preprocessing_and_Unsupervised_ML.ipynb)
+   - [NLP project description](https://colab.research.google.com/drive/12VYt8Z7wXnTKZUHS9NciAE57whZ4KcnU#scrollTo=1rEC5B5T4oam)
+
+### Class 4: 
+- Jupyter notebooks: 
+  - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
+     - [Modified in class](url)
+
+
+### Class 5: 
+* KNIME material
+  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/knime/IPDP.knar)
+  - [KNIME Dowload website](https://www.knime.com/downloads)
+  - [KNIME Learning website](https://www.knime.com/learning)
+    - [Getting started guide](https://www.knime.com/getting-started-guide)
+    - [KNIME Overview](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/knime/OverviewKnime.pdf)
+      - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
+  - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
+    - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/IPDPP-GSSI-20202021/raw/main/knime/KNIME_Introduction_20210208.pptx)
