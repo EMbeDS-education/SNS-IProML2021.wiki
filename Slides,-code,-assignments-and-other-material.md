@@ -99,9 +99,10 @@ https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNoteb
     * [Course and project description](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01Course_Introduction.ipynb)
 
     * [Advanced Libraries for data manipulation/visualization and applications to ](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01NumPy_Pandas.ipynb) 
+    * [Exploratory Data Analysis on the Titanic dataset](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_01Titanic_EDA.ipynb)
     * Created or modified in class
       - [Advanced Libraries for data manipulation/visualization](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_in_class_01NumPy_Pandas.ipynb)
-* The titanic dataset
+* The Titanic dataset
   - [Description](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/datasets/Titanic_data_description.docx)
   - [Actual dataset](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/datasets/TITANIC.csv)
 
