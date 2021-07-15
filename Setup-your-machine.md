@@ -74,7 +74,7 @@ In KNIME Analytics Platform, go to File → Install KNIME Extensions. The *KNIME
 
 2. **Find working Python environment used for the Jupyter notebooks**
     - Launch jupyter 
-    - Click on the Python logo with name env_IPDPP_GSSI2021 (or on the one named Python 3)
+    - Click on the Python logo with name env_iproml_2021 (or on the one named Python 3)
     - Next to '[ ]:' type:<br /> 
      `import sys` <br />
      `sys.executable`
