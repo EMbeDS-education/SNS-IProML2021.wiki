@@ -114,7 +114,7 @@ https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNoteb
 ### Class 4: 
 - Jupyter notebooks: 
   - [BreastCancer 2: Supervised ML](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/EMbeDS-education/SNS-IProML2021/blob/main/jupyter/jupyterNotebooks/M2_03BreastCancer_Supervised_ML.ipynb)
-     - [Modified in class](url)
+    
 
 
 ### Class 5: 
