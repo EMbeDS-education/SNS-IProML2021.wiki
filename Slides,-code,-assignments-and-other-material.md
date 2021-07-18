@@ -119,11 +119,11 @@ https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/jupyter/jupyterNoteb
 
 ### Class 5: 
 * KNIME material
-  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/knime/IPDP.knar)
+  - [KNIME Workflows used in class](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/knime/Breast_Cancer_Analysis.knar)
   - [KNIME Dowload website](https://www.knime.com/downloads)
   - [KNIME Learning website](https://www.knime.com/learning)
     - [Getting started guide](https://www.knime.com/getting-started-guide)
     - [KNIME Overview](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/knime/OverviewKnime.pdf)
       - Selected slides from [here](https://www.knime.com/sites/default/files/2021-01/2021-01-slides-l1-ds.pdf)
   - [KNIME Courses](https://www.knime.com/knime-course-material-download-page)
-    - [KNIME Overview released on 08/02/2021](https://github.com/EMbeDS-education/SNS-IProML2021/raw/main/knime/KNIME_Introduction_20210208.pptx)
+
